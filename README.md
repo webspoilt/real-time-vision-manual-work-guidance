@@ -46,3 +46,7 @@ graph TD
 
 ## 🤝 Contributing
 Contributions regarding model quantization for edge-devices and expanded heuristic rule sets are welcome.
+
+## ?? Future Roadmap & Enhancements
+- **IoT Wearable Integration**
+- **Multi-person tracking**
